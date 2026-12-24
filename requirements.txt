@@ -1,0 +1,13 @@
+numpy
+pandas
+geopandas
+shapely
+pyproj
+rasterio
+scipy
+laspy
+lazrs
+requests
+matplotlib
+pillow
+jupyter
